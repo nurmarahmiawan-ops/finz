@@ -1,0 +1,24 @@
+<!doctype html>
+<html lang="id">
+<head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#090812"><meta name="description" content="Finanime - anime discovery and personal video player">
+<link rel="manifest" href="/manifest.webmanifest"><link rel="stylesheet" href="/src/style.css">
+<title>Finanime</title>
+</head>
+<body>
+<div class="app">
+<header><div class="brand"><span class="brand-mark">F</span><span>FINA<span class="accent">NIME</span></span></div><button id="profileBtn" class="icon-btn" aria-label="Profil">◉</button></header>
+<section class="hero"><div class="eyebrow">YOUR ANIME UNIVERSE</div><h1>Find your next<br><span class="gradient">favorite story.</span></h1><p>Temukan anime, simpan favorit, dan tonton video dari sumber yang kamu miliki atau berhak akses.</p><div class="search"><span>⌕</span><input id="searchInput" placeholder="Cari judul anime..." autocomplete="off"><button id="searchBtn">Cari</button></div></section>
+<nav class="tabs"><button class="tab active" data-tab="discover">Discover</button><button class="tab" data-tab="saved">Watchlist <span id="savedCount">0</span></button><button class="tab" data-tab="player">Player</button></nav>
+<main>
+<section id="discoverView"><div class="section-head"><div><small>EXPLORE</small><h2 id="listTitle">Trending anime</h2></div><span class="muted">Powered by Kitsu</span></div><div id="animeGrid" class="grid"><div class="loading">Memuat anime...</div></div></section>
+<section id="savedView" hidden><div class="section-head"><div><small>YOUR COLLECTION</small><h2>Watchlist</h2></div></div><div id="savedGrid" class="grid"></div></section>
+<section id="playerView" hidden><div class="section-head"><div><small>PERSONAL PLAYER</small><h2>Watch something</h2></div></div><div class="player-shell"><video id="video" controls playsinline preload="metadata"></video><div id="nowPlaying" class="now-playing">Belum ada video dipilih</div></div><div class="source-box"><h3>Putar video</h3><p>Pilih file video dari perangkat atau masukkan URL video langsung yang legal dan bisa diakses.</p><label class="file-label">Pilih file video<input id="fileInput" type="file" accept="video/*"></label><div class="url-row"><input id="videoUrl" type="url" placeholder="https://contoh.com/video.mp4"><button id="loadUrl">Putar URL</button></div><small class="muted">Format yang didukung bergantung pada browser/perangkat. Halaman streaming yang hanya berisi website tidak otomatis bisa diputar sebagai URL video.</small></div></section>
+</main>
+<footer>FINANIME <span>•</span> Discover legally. Watch freely.</footer>
+</div>
+<div id="detailModal" class="modal" hidden><div class="modal-card"><button id="closeModal" class="close">×</button><img id="detailPoster" alt=""><div class="modal-content"><small id="detailMeta"></small><h2 id="detailTitle"></h2><p id="detailSynopsis"></p><button id="saveAnime" class="primary">＋ Add to watchlist</button></div></div></div>
+<div id="toast" class="toast" role="status"></div>
+<script type="module" src="/src/main.js"></script>
+</body></html>
