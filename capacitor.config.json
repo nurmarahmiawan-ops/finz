@@ -1,0 +1,6 @@
+{
+  "appId": "com.finza.finanime",
+  "appName": "Finanime",
+  "webDir": "dist",
+  "bundledWebRuntime": false
+}
